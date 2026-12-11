@@ -110,6 +110,52 @@ export interface Blog {
   tagNotes?: Record<string, string>;
 }
 
+export type DossierLevel = 'Foundation' | 'Practitioner' | 'Specialist';
+
+export interface KeyFinding {
+  label: string;
+  value: string;
+  unit?: string;
+  note?: string;
+}
+
+export interface BasisItem {
+  parameter: string;
+  value: string;
+  basis: string;
+  status: 'sourced' | 'derived' | 'assumption' | 'verify';
+  ref?: string;
+}
+
+export interface Annex {
+  id: string;
+  title: string;
+  summary: string;
+  body_md: string;
+}
+
+export interface Reference {
+  id: string;
+  text: string;
+  url?: string;
+}
+
+export interface Dossier extends Blog {
+  domain?: 'Energy' | 'Materials' | 'Infrastructure';
+  accent?: string;
+  level?: DossierLevel;
+  updated?: string;
+  standfirst?: string;
+  brief?: string[];
+  keyFindings?: KeyFinding[];
+  basisOfDesign?: BasisItem[];
+  annexes?: Annex[];
+  references?: Reference[];
+  relatedProjectIds?: string[];
+  relatedVideoIds?: string[];
+  relatedDossierIds?: string[];
+}
+
 export interface ConnectLink {
   id: string;
   title: string;
@@ -189,7 +235,7 @@ export interface PortfolioData {
   featured: string[];
   featured_designs: string[];
   projects: Project[];
-  blogs: Blog[];
+  blogs: Dossier[];
   designs: Design[];
   connect: ConnectLink[];
   profile: ProfileData;

@@ -11,6 +11,8 @@ import { PhoneFrame } from './OptaMockups';
 import { WalletScreen1, WalletScreen2, WalletScreen3 } from './WalletMockups';
 import { LifeScreen1, LifeScreen2, LifeScreen3 } from './LifeArchitectMockups';
 import { PMTScreenDashboard, PMTScreenWorkspace, PMTScreenSchedule, PMTScreenCostControl, PMTScreenAutopilot } from './PMTMockups';
+import { DossierMarkdown, extractHeadings } from './dossier/DossierMarkdown';
+import sampleDossierMd from './dossier/__fixtures__/sample.md?raw';
 
 // --- Icon Mapping ---
 const socialIcons: Record<string, React.ReactNode> = {
@@ -539,6 +541,9 @@ const BlogModal: React.FC<{
     onOpenSlides: (slides: Slide[]) => void;
 }> = ({ blog, onClose, onOpenSlides }) => {
     const [activeNote, setActiveNote] = useState<string | null>(null);
+    const [activeTestFigure, setActiveTestFigure] = useState<string | null>(null);
+    const isMdTest = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('mdtest') === '1';
+    const testHeadings = useMemo(() => (isMdTest ? extractHeadings(sampleDossierMd) : []), [isMdTest]);
 
     useEffect(() => {
         if (blog) {
@@ -766,6 +771,64 @@ const BlogModal: React.FC<{
                 <div className="max-w-4xl mx-auto p-4 sm:p-8 md:p-12">
                     {renderMarkdown(blog.markdown_content, blog)}
                 </div>
+                {isMdTest && (
+                    <section aria-label="Dossier Markdown Test Harness" className="max-w-4xl mx-auto px-4 sm:px-8 md:px-12 pb-16 pt-8 border-t border-slate-700/80">
+                        <div className="mb-6 p-4 rounded-lg bg-slate-800/70 border border-slate-700">
+                            <p className="font-mono text-xs uppercase tracking-widest text-slate-400 mb-2">
+                                ?mdtest=1 · Extracted Headings ({testHeadings.length})
+                            </p>
+                            <ul className="flex flex-wrap gap-2 text-xs font-mono">
+                                {testHeadings.map((h) => (
+                                    <li key={h.id}>
+                                        <a
+                                            href={`#${h.id}`}
+                                            onClick={(e) => {
+                                                const el = document.getElementById(h.id);
+                                                if (el) {
+                                                    e.preventDefault();
+                                                    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                                }
+                                            }}
+                                            className="inline-block px-2 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 hover:border-red-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600"
+                                        >
+                                            H{h.level}: #{h.id}
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
+                            {activeTestFigure && (
+                                <p className="mt-3 text-xs font-mono text-slate-300">
+                                    onFigure triggered: <span className="text-white">{activeTestFigure}</span>
+                                </p>
+                            )}
+                        </div>
+                        <DossierMarkdown
+                            source={sampleDossierMd}
+                            videoUrl={blog.video_overview_url}
+                            posterUrl={blog.poster}
+                            onFigure={(id) => setActiveTestFigure(id)}
+                            figureMap={{
+                                'sample-chart': (
+                                    <div className="p-4 rounded-lg bg-slate-800/60 border border-slate-700">
+                                        <div className="flex items-center justify-between mb-2">
+                                            <span className="font-mono text-xs uppercase tracking-wider text-slate-300">
+                                                Figure · sample-chart
+                                            </span>
+                                            <span className="font-mono text-[11px] text-slate-400">
+                                                Click to test onFigure
+                                            </span>
+                                        </div>
+                                        <svg viewBox="0 0 360 90" className="w-full h-24" role="img" aria-label="Sample stress response curve">
+                                            <line x1="20" y1="70" x2="340" y2="70" stroke="#475569" strokeWidth="1" />
+                                            <line x1="20" y1="15" x2="20" y2="70" stroke="#475569" strokeWidth="1" />
+                                            <path d="M 20 65 Q 110 20 200 35 T 340 18" fill="none" stroke="#dc2626" strokeWidth="2.5" />
+                                        </svg>
+                                    </div>
+                                ),
+                            }}
+                        />
+                    </section>
+                )}
             </div>
         </div>
     );

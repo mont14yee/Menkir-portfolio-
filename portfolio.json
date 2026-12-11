@@ -177,18 +177,131 @@
     },
     {
       "id": "blog1",
-      "title": "Comprehensive Overview of Floating Solar (FPV) Technology",
+      "title": "Floating PV: design basis, performance drivers and risk",
       "poster": "/images/fpv_poster_1779040094907.webp",
       "poster_prompt": "Lush romanticism movie poster in 27x40 vertical for 'Suns on the Water,' depicting a vast, serene reservoir at sunset with floating solar panels stretching towards the horizon like a metallic lily pad field, golden light glinting off the water and panels, top title in elegant script: 'Suns on the Water: A Floating Solar Saga,' bottom tagline: 'Power Harvested from Reflection,' footer: 'Scripted by Menkir Wolde | A Story of Innovation and Conservation | Energy, Reimagined.' Soft, warm color palette with a dreamy, romantic atmosphere.",
       "tags": [
-        "Technical Manual",
-        "Design"
+        "Floating PV",
+        "Energy systems",
+        "Design basis"
       ],
-      "read_time": "18 min read",
-      "excerpt": "Harnessing the sun's power on water, FPV tech promises enhanced efficiency, water conservation, and a new frontier for clean energy.",
-      "fullContentUrl": "#",
+      "read_time": "9 min read",
+      "excerpt": "Design basis, yield drivers and a risk register for floating PV on man-made reservoirs.",
+      "fullContentUrl": "",
       "video_overview_url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-solar-farm-4952-large.mp4",
-      "markdown_content": "Floating solar, or Floating Photovoltaics (FPV) (sometimes referred to as \"floatovoltaics\"), is an innovative approach to solar energy generation. It involves mounting solar panels on buoyant structures—or floats—out on large water bodies such as reservoirs, lakes, and ponds. This strategy captures the sun's power without occupying valuable land space.\n\n## How Floating Solar Systems Work\nThe core electrical principles of FPV systems mirror those of traditional ground-mounted or rooftop systems, but the infrastructure is adapted for the water environment.\n\n### Power Generation Flow\n1.  **Generation:** The solar panels capture sunlight and generate Direct Current (DC) electricity.\n2.  **Collection:** Cables carry this DC power to a combiner box, which gathers the power from different groups (strings) of panels.\n3.  **Conversion:** The power then moves to an inverter, which changes the DC power into Alternating Current (AC) power, the type used by the grid. Systems may use large central inverters or smaller string inverters distributed across the platform.\n4.  **Transmission Prep:** Next, the AC power usually goes to a transformer, which steps up (makes higher) the voltage. Higher voltage cuts down on power loss when sending electricity over long distances.\n5.  **Grid Connection:** This high-voltage AC power is sent through special underwater or overwater cables to the shore, where the transmission system connects it to the substation and the main electrical grid.\n\n### Essential System Components\nA functioning floating solar system requires specialized parts designed to operate in a wet environment:\n\n| Component | Description and Requirements |\n|---|---|\n| **Solar Panels** | Convert sunlight into DC electricity. Must be efficient, tough, and resistant to humidity and changing temperatures. |\n| **Floaters/Pontoons** | Platforms that keep the system afloat. Typically made of durable, sun-resistant plastic like HDPE that resists rust. They must safely hold panels at the best angle and be strong enough for wind, waves, and sometimes ice. |\n| **Mooring System** | Crucial for security, anchoring the entire setup to stop it from drifting due to wind, currents, or waves. Includes anchors and mooring lines chosen based on water depth, bottom composition, and environmental forces. |\n| **Cabling** | A network of special waterproof, sun-proof, and rust-proof cables (DC and AC) to move power and data. |\n| **Monitoring System** | Known as SCADA (Supervisory Control and Data Acquisition), this system acts as the \"brain,\" tracking real-time data on power output, component health, and weather conditions. |\n\n\n\n## Video Overview\nHere's a quick visual summary of the key concepts in Floating Solar technology.\n\n[VIDEO_PLAYER]\n\n**Nexus Link:** This video overview connects to our ongoing research in the 'Renewable Synergy' workspace within the Notes Pages Nexus, tracking the interplay between FPV, Green Hydrogen, and Geothermal energy solutions.\n\n## Advantages of Floating Solar\nFloating solar systems offer numerous benefits, particularly in land-constrained or drought-prone areas.\n\n*   **Land Preservation:** FPV utilizes otherwise untapped water areas, alleviating the need to use valuable land space for energy generation.\n*   **Enhanced Efficiency (Natural Cooling):** The water body underneath provides a natural cooling effect, boosting power output by up to 15% compared to land-based panels.\n*   **Water Conservation:** The shading provided by the panels significantly reduces water evaporation.\n*   **Improved Water Quality:** By inhibiting sunlight penetration, FPV installations can help control the growth of harmful algae.\n*   **Albedo Effect:** Water's reflective properties can reflect sunlight back onto the panels, increasing the energy yield.\n*   **Co-location Benefits:** FPV pairs well with existing hydroelectric plants, providing a clean energy source that can offset the plant's emissions.\n\n## Challenges and Disadvantages\nDespite the benefits, FPV technology faces specific challenges regarding cost, complexity, and environmental impact.\n\n*   **Higher Initial Cost:** Installation is generally more expensive than ground-mounted systems due to specialized equipment and anchoring.\n*   **Mainly Large-Scale:** FPV is typically designed for utility companies, not individual homes.\n*   **Impact on Aquatic Life:** Floating panels block sunlight, which can affect dependent plants and aquatic life. It's often recommended for man-made water bodies.\n*   **Harsher Environment & Durability:** Components must withstand high wind speed, water erosion, and corrosion. Long-term durability over a 25-year lifespan needs further data.\n*   **Installation Complexity:** The complex mooring and anchoring systems require careful site selection and strict safety precautions.\n\n## Maintenance and Long-Term Performance\nFloating solar systems are usually built to last 25 years or more and require specialized maintenance, including regular checks on panel cleanliness, structural integrity (moorings, anchors, floats), and electrical components to ensure they remain watertight and free from corrosion."
+      "domain": "Energy",
+      "accent": "#38BDF8",
+      "level": "Practitioner",
+      "updated": "2026-12-11",
+      "relatedDossierIds": [
+        "blog2",
+        "blog3"
+      ],
+      "standfirst": "Floating PV moves utility-scale arrays onto reservoirs to save land, gain cooling and reuse hydropower grid connections. The electrical chain matches ground-mount PV. The difficulty is the marine structure: floats, moorings and cables that must survive water-level change, wind and waves for 25 years.",
+      "brief": [
+        "Floating PV mounts modules on HDPE floats moored on man-made reservoirs. The DC and AC chain is conventional; the marine structure is not.",
+        "Lower cell temperature raises yield. At a temperature coefficient of -0.35 %/°C, each 5 °C of cooling adds about 1.75 %. The earlier 'up to 15 %' figure is a ceiling that needs a stated basis.",
+        "Capex is higher than ground-mount, and 25-year durability evidence for floats, moorings and connectors is still thin.",
+        "Best-fit sites are land-constrained regions, reservoirs of low ecological sensitivity and existing hydropower plants that offer a grid connection."
+      ],
+      "keyFindings": [
+        {
+          "label": "Cooling gain per 5 °C",
+          "value": "1.75",
+          "unit": "%",
+          "note": "coefficient -0.35 %/°C, illustrative"
+        },
+        {
+          "label": "Reported uplift ceiling",
+          "value": "up to 15",
+          "unit": "%",
+          "note": "basis not stated"
+        },
+        {
+          "label": "Design life",
+          "value": "25",
+          "unit": "years",
+          "note": "durability data limited"
+        },
+        {
+          "label": "Best-fit host",
+          "value": "Man-made reservoirs",
+          "note": "hydropower co-location reuses the grid connection"
+        }
+      ],
+      "markdown_content": "## Scope\nUtility-scale floating PV on inland, man-made water bodies. Offshore sites add wave and corrosion regimes that are out of scope.\n\n## Power chain\nThe electrical chain matches ground-mount PV.\n1. Modules generate DC.\n2. Strings feed combiner boxes.\n3. Central or string inverters convert DC to AC, on the platform or onshore.\n4. A transformer steps the voltage up to reduce transmission loss.\n5. Underwater or overwater cables export power to the substation.\n\n[[figure:fpv-power-chain]]\n\nThe difference is the environment. All water-side cabling needs UV, water-ingress and abrasion resistance, and must tolerate continuous float movement.\n\n## Components\n| Component | Function | Specification drivers |\n|---|---|---|\n| Modules | DC generation | Humidity and degradation resistance; moisture-barrier construction such as dual-glass is commonly specified |\n| Floats | Buoyancy and tilt | UV-stabilised HDPE; capacity for wind, wave and ice loads; tilt versus wind uplift |\n| Mooring | Station-keeping | Anchor type and line layout set by depth, bed condition, water-level range and environmental loads |\n| Cabling | DC, AC and data | Waterproof, UV- and corrosion-resistant; strain relief for float movement |\n| SCADA | Monitoring | Real-time yield, component health and meteorological data |\n\n## Performance drivers\nThree effects separate floating PV yield from land PV: cell temperature, albedo and soiling.\n\nCooling. DC power follows $P = P_{STC}\\,\\frac{G}{G_{STC}}\\,[1 + \\gamma\\,(T_c - T_{STC})]$, where $\\gamma$ is the module temperature coefficient and $T_{STC}$ is 25 °C. With $\\gamma = -0.35$ %/°C, each 5 °C of cell-temperature reduction adds about 1.75 % [^1]. Use the datasheet value and a thermal model validated on site.\n\nAlbedo. Water reflectance can raise rear-side irradiance on bifacial modules. The gain depends on surface condition and geometry.\n\nSoiling. Dust deposition may be lower, but bird droppings and algae need an access and cleaning plan.\n\nThe earlier figure of up to 15 % uplift is a ceiling, not a design value. At $\\gamma = -0.35$ %/°C it would need a cell temperature about 43 °C lower, so it must include effects beyond cooling or be restated.\n\n## Structure and moorings\nDefine load cases per site, not per product: wind (including uplift on tilted modules), waves and wake, current, ice where applicable and the full water-level range. Moorings must accommodate that range without slack or overload. Starting references are DNV-RP-0584 and the World Bank, ESMAP and SERIS handbook Where Sun Meets Water [^2].\n\n## Environment and permitting\nPanel shading reduces evaporation in proportion to coverage and can limit algal growth, but it also reduces light for aquatic plants. Set a coverage ratio, a water-quality monitoring plan and a decommissioning plan. Floating PV is normally proposed for man-made reservoirs because natural water bodies call for ecological assessment.\n\n## Limitations\n- Capex is higher than ground-mount because of floats, moorings and floating cable systems.\n- The market is utility-scale; it is not a residential product.\n- Evidence for 25-year durability of floats, moorings and connectors is still limited.\n- Installation needs marine safety planning.\n\n## Operations\nDesign for inspection access. Schedule checks of module cleanliness, mooring tension, float integrity, connector corrosion and cable abrasion.\n\n## Video overview\n[VIDEO_PLAYER]\n\nThis overview connects to the Renewable Synergy workspace, which tracks floating PV, green hydrogen and geothermal solutions together.",
+      "annexes": [
+        {
+          "id": "A",
+          "title": "Yield sensitivity (illustrative)",
+          "summary": "Cooling gain as a function of cell-temperature reduction.",
+          "body_md": "The gain from lower cell temperature follows the temperature coefficient:\n\n$$\\frac{\\Delta P}{P} \\approx |\\gamma|\\,\\Delta T_c$$\n\n| Cell-temperature reduction | Yield gain at -0.35 %/°C |\n|---|---|\n| 2 °C | 0.7 % |\n| 5 °C | 1.75 % |\n| 10 °C | 3.5 % |\n| 20 °C | 7.0 % |\n| 43 °C | 15 % |\n\n[[figure:fpv-yield]]\n\nThe table is arithmetic, not a site prediction. Use the datasheet coefficient and a thermal model validated on site."
+        },
+        {
+          "id": "B",
+          "title": "Load cases and mooring checklist",
+          "summary": "Inputs to define before sizing floats and moorings.",
+          "body_md": "- Wind: design speed, direction and return period; uplift on tilted modules.\n- Waves: height, period and fetch; vessel wake if the reservoir is navigable.\n- Water level: full range and rate of change.\n- Current and inflow near intakes or spillways.\n- Ice: thickness and load, where applicable.\n- Bed: geotechnical profile at each anchor location.\n- Anchors and lines: type, stiffness, fatigue life and inspection access.\n- Float-to-float connections: fatigue under cyclic movement.\n- Cable routing: strain relief, abrasion, bend radius and separation from mooring lines.\n- Access: safe landing points for inspection and cleaning."
+        }
+      ],
+      "basisOfDesign": [
+        {
+          "parameter": "Design life",
+          "value": "25 years",
+          "basis": "Project notes",
+          "status": "verify"
+        },
+        {
+          "parameter": "Uplift ceiling versus land PV",
+          "value": "up to 15 %",
+          "basis": "Project notes; basis not stated",
+          "status": "verify"
+        },
+        {
+          "parameter": "Temperature coefficient",
+          "value": "-0.35 %/°C",
+          "basis": "Illustrative crystalline-silicon value",
+          "status": "assumption",
+          "ref": "1"
+        },
+        {
+          "parameter": "Cooling gain",
+          "value": "1.75 % per 5 °C",
+          "basis": "0.35 x 5",
+          "status": "derived",
+          "ref": "1"
+        },
+        {
+          "parameter": "Cell-temperature drop implied by +15 %",
+          "value": "about 43 °C",
+          "basis": "15 / 0.35",
+          "status": "derived",
+          "ref": "1"
+        },
+        {
+          "parameter": "Float material",
+          "value": "HDPE",
+          "basis": "Project notes",
+          "status": "verify"
+        },
+        {
+          "parameter": "Design guidance",
+          "value": "DNV-RP-0584; ESMAP handbook",
+          "basis": "Candidate references, edition to confirm",
+          "status": "verify",
+          "ref": "2"
+        }
+      ],
+      "references": [
+        {
+          "id": "1",
+          "text": "Illustrative calculation. The coefficient is an assumption; replace it with the module datasheet value."
+        },
+        {
+          "id": "2",
+          "text": "DNV, DNV-RP-0584, Design, development and operation of floating solar photovoltaic systems. World Bank Group, ESMAP and SERIS, Where Sun Meets Water: Floating Solar Handbook for Practitioners (2019). Candidate references: confirm editions and pages before citing."
+        }
+      ]
     }
   ],
   "designs": [
